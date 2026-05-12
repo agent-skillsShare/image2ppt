@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knight PPTX Generator"
+  short_description: "Generate new PowerPoint presentations from scratch with GPT illustrations"
+  default_prompt: "Use $knight-pptx-generator-skill to create a new PowerPoint presentation on the given topic with auto-generated illustrations."
